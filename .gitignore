@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+_contact*.jpg
+_preview
+_screens
